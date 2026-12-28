@@ -41,6 +41,12 @@ Because the app registers a service worker, serve it over `http://localhost` or 
 
 The PWA manifest defines the app name, colors, start URL, and 192 px and 512 px icons.
 
+## Automatic updates
+
+The app checks for a newer service worker when it launches and when it returns to the foreground. App assets use a network-first cache policy, so new files are downloaded and stored automatically. If the network is unavailable, the previously cached app shell remains available.
+
+No cache version or PWA reinstallation is required after publishing changes.
+
 ## Project files
 
 - `index.html` — app interface and lookup logic
