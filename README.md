@@ -5,6 +5,7 @@ Word Lookup is a lightweight, installable web app that helps English learners fi
 ## Features
 
 - Quick lookup for an English word
+- Separate English-to-Italian and Italian-to-English lookup tabs
 - Italian and English dictionary links
 - Context examples and idioms
 - American English pronunciation examples
@@ -18,6 +19,7 @@ Each lookup opens the matching search page on an external website:
 - **Definitions:** WordReference, Cambridge Dictionary, Oxford Learner's Dictionaries, and Longman
 - **Usage:** Reverso Context
 - **Pronunciation:** YouGlish (American English)
+- **Italian to English:** WordReference and Cambridge Italian-English Dictionary
 
 An internet connection is required to search these external services.
 
